@@ -417,8 +417,3 @@ Note: this is also empty on the default Sakila data. To test on the sample data,
 1. Open MySQL Workbench and connect to your server.
 2. Import the Sakila sample database first (needed for Q10).
 3. Open `assignment_queries.sql` and run it.
-
-# Notes
-
-- The outputs shown for Q7, Q8 and Q9 come from running the queries on the given sample data. The Q10 queries use the standard Sakila table and column names, so run them in Workbench to confirm.
-- Submit the two PDFs directly to the LMS. Do not zip them.
